@@ -1,0 +1,282 @@
+[
+ {
+  "id": "demo-1",
+  "cat": "phone",
+  "name": {
+   "ar": "ورشة الهاتف (تجريبي)",
+   "fr": "Atelier Mobile (démo)"
+  },
+  "wilaya": 25,
+  "commune": "Constantine",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: شاشة، بطارية",
+   "fr": "Commerce fictif : écran, batterie"
+  },
+  "products": {
+   "ar": "شاشة، بطارية",
+   "fr": "écran, batterie"
+  },
+  "price": 2500,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": true,
+  "created": "2026-12-01"
+ },
+ {
+  "id": "demo-2",
+  "cat": "print",
+  "name": {
+   "ar": "مطبعة الورقة (تجريبي)",
+   "fr": "Imprimerie La Feuille (démo)"
+  },
+  "wilaya": 16,
+  "commune": "Alger Centre",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: طباعة، تجليد",
+   "fr": "Commerce fictif : impression, reliure"
+  },
+  "products": {
+   "ar": "طباعة، تجليد",
+   "fr": "impression, reliure"
+  },
+  "price": 10,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": true,
+  "created": "2026-12-02"
+ },
+ {
+  "id": "demo-3",
+  "cat": "books",
+  "name": {
+   "ar": "مكتبة القلم (تجريبي)",
+   "fr": "Librairie Le Calame (démo)"
+  },
+  "wilaya": 31,
+  "commune": "Oran",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: كراريس، أدوات مدرسية",
+   "fr": "Commerce fictif : cahiers, fournitures"
+  },
+  "products": {
+   "ar": "كراريس، أدوات مدرسية",
+   "fr": "cahiers, fournitures"
+  },
+  "price": 80,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": true,
+  "created": "2026-12-03"
+ },
+ {
+  "id": "demo-4",
+  "cat": "fabric",
+  "name": {
+   "ar": "خيط وإبرة (تجريبي)",
+   "fr": "Fil et Aiguille (démo)"
+  },
+  "wilaya": 19,
+  "commune": "Setif",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: قماش، خياطة",
+   "fr": "Commerce fictif : tissu, couture"
+  },
+  "products": {
+   "ar": "قماش، خياطة",
+   "fr": "tissu, couture"
+  },
+  "price": 600,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": false,
+  "created": "2026-12-04"
+ },
+ {
+  "id": "demo-5",
+  "cat": "car",
+  "name": {
+   "ar": "كراج الطريق (تجريبي)",
+   "fr": "Garage La Route (démo)"
+  },
+  "wilaya": 9,
+  "commune": "Blida",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: تغيير الزيت",
+   "fr": "Commerce fictif : vidange"
+  },
+  "products": {
+   "ar": "تغيير الزيت",
+   "fr": "vidange"
+  },
+  "price": 1500,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": false,
+  "created": "2026-12-05"
+ },
+ {
+  "id": "demo-6",
+  "cat": "home",
+  "name": {
+   "ar": "دار الصيانة (تجريبي)",
+   "fr": "Maison Services (démo)"
+  },
+  "wilaya": 23,
+  "commune": "Annaba",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: سباكة، كهرباء",
+   "fr": "Commerce fictif : plomberie, électricité"
+  },
+  "products": {
+   "ar": "سباكة، كهرباء",
+   "fr": "plomberie, électricité"
+  },
+  "price": 2000,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": false,
+  "created": "2026-12-06"
+ },
+ {
+  "id": "demo-7",
+  "cat": "food",
+  "name": {
+   "ar": "حانوت الحومة (تجريبي)",
+   "fr": "Épicerie du Quartier (démo)"
+  },
+  "wilaya": 25,
+  "commune": "El Khroub",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: زيت، سميد",
+   "fr": "Commerce fictif : huile, semoule"
+  },
+  "products": {
+   "ar": "زيت، سميد",
+   "fr": "huile, semoule"
+  },
+  "price": null,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": false,
+  "created": "2026-12-07"
+ },
+ {
+  "id": "demo-8",
+  "cat": "fashion",
+  "name": {
+   "ar": "أناقة (تجريبي)",
+   "fr": "Boutique Élégance (démo)"
+  },
+  "wilaya": 13,
+  "commune": "Tlemcen",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: قندورة، كاراكو",
+   "fr": "Commerce fictif : gandoura, karakou"
+  },
+  "products": {
+   "ar": "قندورة، كاراكو",
+   "fr": "gandoura, karakou"
+  },
+  "price": 4500,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": false,
+  "created": "2026-12-08"
+ },
+ {
+  "id": "demo-9",
+  "cat": "electronics",
+  "name": {
+   "ar": "نقطة تقنية (تجريبي)",
+   "fr": "Point Tech (démo)"
+  },
+  "wilaya": 6,
+  "commune": "Bejaia",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: حاسوب، شاحن",
+   "fr": "Commerce fictif : ordinateur, chargeur"
+  },
+  "products": {
+   "ar": "حاسوب، شاحن",
+   "fr": "ordinateur, chargeur"
+  },
+  "price": 1200,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": false,
+  "created": "2026-12-09"
+ },
+ {
+  "id": "demo-10",
+  "cat": "beauty",
+  "name": {
+   "ar": "صالون الياسمين (تجريبي)",
+   "fr": "Salon Jasmin (démo)"
+  },
+  "wilaya": 5,
+  "commune": "Batna",
+  "address": {
+   "ar": "عنوان تجريبي غير حقيقي",
+   "fr": "Adresse fictive"
+  },
+  "description": {
+   "ar": "محل خيالي للعرض: حلاقة، عناية",
+   "fr": "Commerce fictif : coiffure, soins"
+  },
+  "products": {
+   "ar": "حلاقة، عناية",
+   "fr": "coiffure, soins"
+  },
+  "price": 800,
+  "hours": "09:00 – 18:00",
+  "phone": null,
+  "coords": null,
+  "featured": false,
+  "created": "2026-12-10"
+ }
+]
