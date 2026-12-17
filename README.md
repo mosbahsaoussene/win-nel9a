@@ -1,12 +1,3 @@
-# Win Nl9a – وين نلقى؟
+# esbuild
 
-```
-npm install
-npm run dev
-npm run build
-```
-Vercel: import the repo, framework Vite (no configuration).
-
-Listings in `src/data/listings.json` are fictional. Add `phone` or `coords: [lat, lng]` only for real, verified values to show the Call / Map buttons.
-
-Wilayas and communes (58-wilaya layout): github.com/othmanus/algeria-cities
+This is the Windows 64-bit binary for esbuild, a JavaScript bundler and minifier. See https://github.com/evanw/esbuild for details.
